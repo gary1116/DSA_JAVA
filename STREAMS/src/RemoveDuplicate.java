@@ -6,6 +6,10 @@ public class RemoveDuplicate {
         return Math.toIntExact(Arrays.stream(arr).distinct().count());
     }
 
+    public static int[] onlydistinctValues(int [] arr){
+        return Arrays.stream(arr).distinct().toArray();
+    }
+
     public static void main(String[] args) {
         Scanner sc= new Scanner(System.in);
         System.out.println("enter the length of array:-");
@@ -17,5 +21,11 @@ public class RemoveDuplicate {
         }
 
        int count=onlydistint(arr);
+        int [] distinct=onlydistinctValues(arr);
+
+        System.out.println("The count of distinct values is :-"+count);
+        for(int val:distinct){
+            System.out.println(val);
+        }
     }
 }
