@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Scanner;
 import java.util.TreeSet;
 
@@ -12,6 +14,58 @@ public class UnionOfTwo {
             set.add(arr2[i]);
         }
         return set.stream().mapToInt(Integer::intValue).toArray();
+    }
+
+    public static int[] doingUnionOfTwo(int[] arr1, int[] arr2){
+
+        List<Integer> list = new ArrayList<>();
+
+        int i = 0;
+        int j = 0;
+
+        while(i < arr1.length && j < arr2.length){
+
+            if(arr1[i] < arr2[j]){
+
+                if(list.isEmpty() || list.get(list.size()-1) != arr1[i]){
+                    list.add(arr1[i]);
+                }
+                i++;
+
+            }else if(arr2[j] < arr1[i]){
+
+                if(list.isEmpty() || list.get(list.size()-1) != arr2[j]){
+                    list.add(arr2[j]);
+                }
+                j++;
+
+            }else{
+
+                if(list.isEmpty() || list.get(list.size()-1) != arr1[i]){
+                    list.add(arr1[i]);
+                }
+                i++;
+                j++;
+            }
+        }
+
+        while(i < arr1.length){
+
+            if(list.isEmpty() || list.get(list.size()-1) != arr1[i]){
+                list.add(arr1[i]);
+            }
+            i++;
+        }
+
+        while(j < arr2.length){
+
+            if(list.isEmpty() || list.get(list.size()-1) != arr2[j]){
+                list.add(arr2[j]);
+            }
+            j++;
+        }
+
+        return list.stream().mapToInt(Integer::intValue).toArray();
     }
 
     public static void main(String[] args) {
@@ -32,7 +86,7 @@ public class UnionOfTwo {
             arr2[i]=sc.nextInt();
         }
 
-        int [] result= unionIt(arr,arr2);
+        int [] result= doingUnionOfTwo(arr,arr2);
 
         for(int i:result){
             System.out.println(i);
