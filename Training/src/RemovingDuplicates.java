@@ -37,10 +37,10 @@ public class RemovingDuplicates {
         }
 
 
-        int [] result= removeDuplicate(arr);
-        for(int i:result){
-            System.out.println(i);
-        }
+//        int [] result= removeDuplicate(arr);
+//        for(int i:result){
+//            System.out.println(i);
+//        }
 
         int resultInt=removingDuplicatesUltra(arr);
 
