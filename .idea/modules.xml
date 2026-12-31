@@ -8,6 +8,7 @@
       <module fileurl="file://$PROJECT_DIR$/SchoolLevelProblems/SchoolLevelProblems.iml" filepath="$PROJECT_DIR$/SchoolLevelProblems/SchoolLevelProblems.iml" />
       <module fileurl="file://$PROJECT_DIR$/Training/Training.iml" filepath="$PROJECT_DIR$/Training/Training.iml" />
       <module fileurl="file://$PROJECT_DIR$/sorting/sorting.iml" filepath="$PROJECT_DIR$/sorting/sorting.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Training/testing/testing.iml" filepath="$PROJECT_DIR$/Training/testing/testing.iml" />
     </modules>
   </component>
 </project>
